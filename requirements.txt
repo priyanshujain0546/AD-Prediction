@@ -1,0 +1,63 @@
+# Core Python Scientific Stack
+numpy
+pandas
+scipy
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# Machine Learning
+scikit-learn
+xgboost
+lightgbm
+catboost
+
+# Deep Learning
+tensorflow
+keras
+torch
+torchvision
+torchaudio
+
+# NLP
+nltk
+spacy
+transformers
+sentencepiece
+
+# Model Deployment
+streamlit
+fastapi
+uvicorn
+
+# Feature Engineering
+scikit-learn-intelex
+category_encoders
+
+# Data Handling & Processing
+openpyxl
+xlrd
+python-multipart
+pyyaml
+
+# Model Saving / Loading
+joblib
+pickle5
+
+# Metrics & Explainability
+shap
+lime
+
+# Jupyter Notebook Support
+ipykernel
+jupyter
+notebook
+
+# Web scraping (optional but useful)
+requests
+beautifulsoup4
+
+# File operations
+python-dotenv
